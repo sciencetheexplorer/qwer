@@ -181,6 +181,25 @@ button{cursor:pointer}
     background: #e8f5ec;
 }
 
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+    .lesson-card h2 {
+        font-size: 18px;
+    }
+
+    .lesson-content {
+        padding: 15px;
+    }
+
+    .lesson-content p {
+        font-size: 15px;
+    }
+
+    .organelle-table {
+        font-size: 14px;
+    }
+}
 
 /* =================================
    BIOVERSE LESSON 3 - PLANT CELL
@@ -306,6 +325,36 @@ button{cursor:pointer}
     margin-bottom: 0;
 }
 
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    #lesson-3 > h2 {
+        font-size: 18px;
+        padding: 14px;
+    }
+
+    #lesson-3 .lesson-content {
+        padding: 15px;
+    }
+
+    #lesson-3 p,
+    #lesson-3 .lesson-reminder {
+        font-size: 15px;
+    }
+
+    #lesson-3 .organelle-table {
+        font-size: 14px;
+    }
+
+    #lesson-3 .photosynthesis-box {
+        padding: 14px;
+    }
+
+    #lesson-3 .equation {
+        font-size: 15px;
+    }
+}
 
 /* =====================================
    BIOVERSE - LESSON 4
@@ -348,11 +397,6 @@ button{cursor:pointer}
     margin-bottom: 18px;
 }
 
-#lesson-4 .lesson-content {
-    padding: 25px 23px 30px;
-    color: #172b27;
-    line-height: 1.7;
-}
 
 /* COMPARISON TABLE */
 
@@ -399,13 +443,42 @@ button{cursor:pointer}
 }
 
 #lesson-4 .real-life-connection p {
-    color: #172b27;
+    color: #647b70;
     font-size: 18px;
     line-height: 1.8;
     margin: 0;
 }
 
-.....
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    #lesson-4 .lesson-title {
+        font-size: 18px;
+        padding: 16px;
+    }
+
+    #lesson-4 .lesson-content {
+        padding: 15px;
+    }
+
+    #lesson-4 .comparison-table {
+        font-size: 15px;
+    }
+
+    #lesson-4 .comparison-table th,
+    #lesson-4 .comparison-table td {
+        padding: 10px;
+    }
+
+    #lesson-4 .real-life-connection h3 {
+        font-size: 19px;
+    }
+
+    #lesson-4 .real-life-connection p {
+        font-size: 15px;
+    }
+}
 
 .module-label {
     display: none !important;
@@ -560,4 +633,27 @@ body.dark .dashBadgesesson-section,
  body.dark .dashPoints
  {
     color: #5c6169;
-}
+}@media(max-width:850px){
+.nav{display:none;position:absolute;top:75px;left:0;right:0;background:white;padding:12px 18px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.nav.open{display:flex}
+.nav button{flex:1 1 30%}
+.mobile-menu{display:block}
+.hero{grid-template-columns:1fr}
+.hero-art{min-height:210px}
+.orb{width:205px}
+.grid{grid-template-columns:repeat(2,1fr)}
+.stats{grid-template-columns:repeat(2,1fr)}
+.explorer,.dashboard-grid{grid-template-columns:1fr}}
+@media(max-width:560px)
+
+.container{padding:22px 15px 50px}
+.topbar{padding:0 15px}.grid,
+.lesson-list{grid-template-columns:1fr}
+.stats{gap:9px}.stat{padding:13px}
+.stat strong{font-size:23px}
+.hero{padding:27px 22px}
+.hero-art{min-height:180px}
+.orb{width:175px}
+.section-head{align-items:start;flex-direction:column}
+.badge-grid{grid-template-columns:repeat(3,1fr)}
+.badge-item{padding:10px 5px}
